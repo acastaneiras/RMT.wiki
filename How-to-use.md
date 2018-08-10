@@ -1,4 +1,4 @@
-# Main Menu
+## Main Menu
 
 There are 4 options, **Create material from Material 2.0**, **Create Material from**
 **existing**, **Edit material** and **Create Materials with Maps from .x subsets (Beta)**.
