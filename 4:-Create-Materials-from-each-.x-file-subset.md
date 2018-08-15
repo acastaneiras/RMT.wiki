@@ -20,7 +20,7 @@ Having all of this in mind, let's proceed to the guide.
 
 
 
-At first you need to set the default parameters that all your material files will have. You can set them whether from a <b>default material</b> or an <b>existing</b> one. 
+At first, you need to set the default parameters that all your material files will have. You can set them whether from a <b>default material</b> or an <b>existing</b> one. 
 
 <p align="center"><img src="https://user-images.githubusercontent.com/33935297/44049417-4e81bb52-9f34-11e8-8ee1-98e2a53f7538.png" width="550"/></p>
 
