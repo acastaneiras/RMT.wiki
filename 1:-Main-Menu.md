@@ -1,6 +1,6 @@
-When you have already extracted the .zip you downloaded from [here](https://github.com/Syloid/RMT/releases) into your Extension folder from ray 
+When you have already extracted the .zip you downloaded from [here](https://github.com/Syloid/RMT/releases) into your Extension folder from [ray-mmd](github.com/ray-cast/ray-mmd)
 
-**Example:** (_F:\MikuMikuDanceE_v926\UserFile\Accessory\ray-mmd-1.5.0\Extension\RMT-v1.2_) you need to open the `RMT.exe`
+**Example:** (_F:\MikuMikuDanceE_v926\UserFile\Accessory\ray-mmd-1.5.0\Extension\RMT-v1.2_)... you need to open the `RMT.exe`
  
 <p align="center">There are 4 options, "<b>Create material from Material 2.0</b>", "<b>Create Material from existing</b>", "<b>Edit material</b>" and "<b>Create Materials with Maps from .x subsets (Beta)</b>".</p>
 
