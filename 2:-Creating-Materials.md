@@ -10,3 +10,5 @@ will have to choose whether to <b><i>overwrite the file</i></b> or <b><i>change 
 <p align="center">You can specify a folder for your material by clicking ‘<i>Yes</i>’ to this window.</p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/33935297/44006606-7029d6a2-9e87-11e8-85b0-e2be29a93f5c.png" width="500"/></p>
+
+See [3 - Editing Materials](https://github.com/Syloid/RMT/wiki/3:-Editing-Materials) for more information.
